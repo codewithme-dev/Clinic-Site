@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { BrowserRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';
 import { Sparkles, Phone, Menu, X, Globe, Share2, MapPin } from 'lucide-react';
 import Home, { Services, About, Contact } from './pages/Home';
 import Booking from './pages/Booking';
